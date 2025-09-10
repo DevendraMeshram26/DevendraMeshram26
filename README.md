@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <h1 align="center">Hi 👋, I'm Devendra Meshram</h1>
 <h3 align="center">AI/ML and Full-Stack Developer with hands-on experience in building NLP-driven applications, LLM-based chatbots, automation tools, and end-to-end web projects. Skilled in programming, web frameworks, AI/ML tools, and cloud-based technologies.</h3>
